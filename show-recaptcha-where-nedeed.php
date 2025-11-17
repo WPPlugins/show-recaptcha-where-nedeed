@@ -1,14 +1,14 @@
 <?php
 /**
- * @package Show Recaptcha Where Nedeed
- * @version 1.3.0
+ * @package Show_Recaptcha_Where_Nedeed
+ * @version 1.2.3
  */
 /*
 Plugin Name: Show Recaptcha Where Nedeed
 Plugin URI: https://www.getwebsolution.it/mostra-recaptcha-dove-necessario/
 Description: Fixes Contact Form 7's Recaptcha v3 so it only appears on pages with contact forms.
 Author: Ermald Billa
-Version: 1.3.0
+Version: 1.2.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Author URI: https://getwebsolution.it
