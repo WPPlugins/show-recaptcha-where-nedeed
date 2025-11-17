@@ -1,10 +1,10 @@
-=== Show_Recaptcha_Where_Nedeed ===
+=== Show Recaptcha Where Nedeed ===
 Contributors: ermaldbilla
 Donate link: http://getwebsolution.it/
 Tags: contact form 7, recaptcha, spam, security
 Requires at least: 5.0
-Tested up to: 6.7
-Stable tag: 1.2.2
+Tested up to: 6.8.3
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,9 @@ This plugin ensures that Contact Form 7's Recaptcha v3 only appears on pages wit
 Go to Settings->Show Recaptcha and use the checkbox to enable or disable the Recaptcha functionality.
 
 == Changelog ==
+
+= 1.3.1 =
+* Confirmed compatibility with WordPress 6.8.3
 
 = 1.2.2 =
 * Bug fixing
